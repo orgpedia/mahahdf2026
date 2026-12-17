@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahahdf2026.orgpedia.in/sitemap.xml
