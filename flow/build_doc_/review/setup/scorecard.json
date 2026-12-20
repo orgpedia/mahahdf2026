@@ -2,7 +2,7 @@
  "dept": "mahahdf2026",
  "grs": 50,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 50,
   "to_read": 50,
@@ -510,6 +510,13 @@
    "issues": 44,
    "share": 18.0,
    "grs": 9
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 3,
+   "share": 6.0,
+   "grs": 3
   },
   "core:table_review": {
    "step": "block_check",

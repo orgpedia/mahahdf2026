@@ -18,4 +18,5 @@ Over 50 files (written by `docflow export`).
 | block_check | `core:table_review` | info | 4 | 8.0% | 89 |
 | block_check | `core:block_unfinished` | info | 9 | 18.0% | 44 |
 | block_check | `core:lines_run_together` | info | 2 | 4.0% | 3 |
+| main_text | `core:split_disagrees` | info | 3 | 6.0% | 3 |
 <!-- /issues -->
